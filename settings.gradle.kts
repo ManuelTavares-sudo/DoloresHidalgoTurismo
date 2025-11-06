@@ -19,5 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DoloresHidalgoTurismo"
+rootProject.name = "DoloreshidalgoTurismo"
 include(":app")
+ 

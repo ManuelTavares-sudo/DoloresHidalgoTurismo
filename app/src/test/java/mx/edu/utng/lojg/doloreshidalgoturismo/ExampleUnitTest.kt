@@ -1,4 +1,4 @@
-package mx.edu.utng.math.doloreshidalgoturismo
+package mx.edu.utng.lojg.doloreshidalgoturismo
 
 import org.junit.Test
 
